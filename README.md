@@ -69,3 +69,16 @@ E_Ticaret_BI_Dashboard.pbix: Power BI analiz raporu.
 Not
 
 Bu proje eğitim ve portföy amacıyla hazırlanmış, kurgusal veriler içeren bir çalışmadır. Gerçek müşteri verileri kullanılmamıştır.
+
+
+
+## Dashboard Ekran Görüntüleri
+
+### 1. Satış Performansı
+
+![Satış Performansı](screenshots/01_Satis_Performansi.png)
+
+### 2. Kârlılık ve İade Analizi
+
+![Kârlılık ve İade Analizi](screenshots/02_Karlilik_Iade_Analizi.png)
+
