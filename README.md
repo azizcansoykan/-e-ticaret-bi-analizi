@@ -1,60 +1,48 @@
-	E-Ticaret Satış ve Kârlılık Analizi
+# E-Ticaret Satış ve Kârlılık Analizi
 
-Proje Hakkında
+## Proje Hakkında
 
 Bu projede, örnek bir e-ticaret işletmesinin satış, müşteri, ürün, kârlılık ve iade verileri Microsoft SQL Server ve Power BI kullanılarak analiz edilmiştir.
 
 Projenin amacı, ilişkisel veritabanı oluşturma, SQL sorgulama, veri modelleme, DAX hesaplamaları ve interaktif raporlama becerilerini uygulamalı olarak göstermektir.
 
-Kullanılan Teknolojiler
 
-Microsoft SQL Server (T-SQL)
+## Kullanılan Teknolojiler
 
-SQL Server Management Studio (SSMS)
+- Microsoft SQL Server (T-SQL)
+- SQL Server Management Studio (SSMS)
+- Microsoft Power BI
+- DAX
 
-Microsoft Power BI
 
-DAX
-
-Veri Modeli
+## Veri Modeli
 
 Veritabanı altı temel tablodan oluşmaktadır:
 
-Musteriler
-
-Siparisler
-
-SiparisDetaylari
-
-Urunler
-
-Kategoriler
-
-Iadeler
+- Musteriler
+- Siparisler
+- SiparisDetaylari
+- Urunler
+- Kategoriler
+- Iadeler
 
 Ayrıca ürün satış performansını incelemek amacıyla bir SQL VIEW oluşturulmuştur.
 
-Power BI Rapor Sayfaları
+## Power BI Rapor Sayfaları
 
-1. Satış Performansı
+### 1. Satış Performansı
 
-Toplam ve net ciro analizi
+- Toplam ve net ciro analizi
+- Kategorilere göre satışlar
+- Aylık satış performansı
+- Müşteri bazlı satış analizi
 
-Kategorilere göre satışlar
+### 2. Kârlılık ve İade Analizi
 
-Aylık satış performansı
-
-Müşteri bazlı satış analizi
-
-2. Kârlılık ve İade Analizi
-
-Ürün bazında brüt kâr
-
-İade tutarı ve iade oranı
-
-İade sonrası kâr ve kâr marjı
-
-Sipariş durumları ve teslimat oranı
+- Ürün bazında brüt kâr
+- İade tutarı ve iade oranı
+- İade sonrası kâr ve kâr marjı
+- Sipariş durumları ve teslimat oranı
 
 Örnek Veri Seti Sonuçları
 
